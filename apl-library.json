@@ -1,0 +1,20 @@
+{
+  "name": "parsley",
+  "package": "Parsley",
+  "version": "1.0.0",
+  "title": "مكتبة parsley — مكتبة ometa للغة APL للغة APL",
+  "description": "مكتبة ometa للغة APL. كلمات عربية للغة APL تلف حزمة ometa.",
+  "entry": "parsley_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "Parsley"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "parsley"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-parsley"
+}
